@@ -1,15 +1,42 @@
-# Stock Live Dash
+# StockDashDemo
 
+A data analysis and visualization project built to explore stock market data. Developed as a personal project to practice data manipulation and interactive dashboarding in Python.
 
-O script é uma aplicação em Python que utiliza a biblioteca yfinance para obter dados históricos de preços de ações da Bolsa de Valores de São Paulo (B3) e a biblioteca Plotly para criar um gráfico de linha interativo com esses dados. Além disso, o script também realiza uma regressão linear para prever os preços das ações nos próximos 6 meses e adiciona esses valores previstos ao gráfico.
+## Overview
 
-Para utilizar o script, é necessário ter instalado em sua máquina os seguintes pacotes:
+This project uses historical IBOVESPA data from Yahoo Finance to build an exploratory notebook that:
+- loads and structures market close prices;
+- applies a linear regression model over the historical series;
+- creates an interactive Plotly chart with historical values and projected trend points.
 
-    yfinance
-    plotly
-    pandas
-    scipy
+## Requirements
 
-Além disso, é preciso ter uma conexão com a internet para que o script possa acessar os dados de ações.
+- Python 3.x
+- yfinance
+- pandas
+- numpy
+- scipy
+- plotly
+- jupyter
 
-Para executar o script, basta copiar o código acima e colar em um ambiente de desenvolvimento como o Jupyter Notebook ou o Google Colab e pressionar "Shift + Enter" para rodar cada célula. O gráfico de linha com os dados de ações e as previsões será exibido no final.
+## How to run
+
+1. Clone the repository.
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the notebook:
+   ```bash
+   jupyter notebook
+   ```
+
+## Project structure
+
+- `DashBVSP.ipynb`: Main notebook with data loading, regression analysis, and interactive visualization.
+- `requirements.txt`: Python dependencies required to run the notebook.
+- `README.md`: Project documentation and execution instructions.
+
+## License
+
+MIT
